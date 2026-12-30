@@ -1,19 +1,22 @@
-# 3D Office Room Planner
+# Home Builder Simulator
 
-A Three.js room planner built to lay out a real home office — an 11.5 × 14.5 ft room with an 8.5 ft ceiling — before moving a single piece of furniture.
+A 3D home builder that grew out of my office room planner: design a whole house — multiple floors, a real lot, front and back yards — and watch the cost estimate update as you build.
 
-**Live site:** https://muse.ai/s/3d-office-room-planner-xcxv7tsvxy2xoxdxk/qnXIA50UEf7OeVSsDbjJyFrkbkBYhz7Yi5GTvdtk_E8
+**Live demo:** https://gregcarlson-dev.github.io/3d-office-room-planner/
 
 ## What it does
 
-- **True-to-the-room defaults** — the actual room's dimensions, window and closet placement, and a "Current Room" preset matching the real space (blinds on the wide window, sheers on the tall one, even the ceiling fan and the kids' drawings on the wall)
-- **5 layout presets** and a **14-piece furniture catalog**
-- **Custom piece builder** plus **.obj / .glb model import** for pieces the catalog doesn't have
-- **Sun-position simulation** for Burleson's latitude/longitude, so you can see where the light actually falls at a given time
-- **4 cameras** for walkthrough-style views, and pet beds for the two who really run the office — a black Lab and a brindle cat
+- **Multiple floors** — design floor by floor, room by room, with drag-and-drop pieces and a custom piece builder
+- **Two lot types** — a suburban 60 × 120 ft lot, or 2 acres in the country
+- **Landscaping** — front- and back-yard catalogs and presets: trees, beds, fences, driveway and more
+- **Live cost estimate panel** — a running ballpark that updates as the design changes
+- **Real sun and weather** — a sun-position engine for Burleson, Texas, plus live Burleson weather from Open-Meteo
+- **Save / load** — export and import your design as JSON
+- **The original office is still in there** — the room this project started as (v1.0.0) is preserved as a room in the default house
 
 ## Files
 
-- `index.html` — the complete planner in one self-contained file
+- `index.html` — the complete simulator in one self-contained file
+- `CHANGELOG.md` — version history and patch notes
 
 *Designed and directed by Greg Carlson; built with AI agents.*
