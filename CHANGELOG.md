@@ -1,5 +1,15 @@
 # Changelog
 
+## [2.2.0] — 2026-12-30
+
+- **Much more realistic materials:** siding, brick, stone, shingles, grass and concrete were redrawn at four times the detail, with surface relief so mortar lines, lap siding and shingle edges catch the light.
+- **Better light:** softer, sharper shadows, a sky that glows around the sun, distance haze, a gentle film-style colour grade and soft highlights. The scene opens at 4:30 PM for long late-day shadows.
+- **Redesigned houses:** each of the five styles has its own trim, door colour and details (shutters, corner boards, gutters, downspouts, stone chimney on the cabin, dark modern trim), and the Suburban Brick now has a porch.
+- **Trees** have fuller, natural-looking canopies with leaf texture.
+- **Neighbour houses** have real siding, brick, windows and shingled roofs.
+- **Fixed:** wide hip roofs were drawn skewed; preset houses now fit the 60 ft lot with a garage.
+- Phones and low-memory devices skip the extra effects and use smaller shadow maps so the planner stays smooth.
+
 ## [2.1.0] — 2026-12-29
 
 - **Any location:** search a city or ZIP, or use the device's location. The sun path, the clock and live weather follow the place you pick, which is saved only in your browser. Before, they were fixed to one hard-coded town.
